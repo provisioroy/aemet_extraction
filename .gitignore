@@ -1,0 +1,7 @@
+old/*
+extraction_state.json
+cosas.py
+.vscode/*
+airflow/.vscode/*
+*.env
+*.csv
